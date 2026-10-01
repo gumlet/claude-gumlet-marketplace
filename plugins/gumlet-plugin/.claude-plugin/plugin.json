@@ -1,8 +1,13 @@
 {
   "name": "gumlet-plugin",
-  "description": "Gumlet MCP over OAuth for Claude Code and hosted Claude surfaces",
+  "displayName": "Gumlet",
+  "description": "Connect Claude Code to Gumlet video workspaces, assets, live, and insights over OAuth",
   "version": "1.0.0",
+  "homepage": "https://www.gumlet.com",
+  "keywords": ["mcp", "gumlet", "video", "analytics", "oauth"],
+  "defaultEnabled": false,
   "author": {
-    "name": "Gumlet"
+    "name": "Gumlet",
+    "url": "https://www.gumlet.com"
   }
 }

@@ -1,14 +1,15 @@
 {
   "name": "gumlet-marketplace",
-  "description": "Gumlet MCP over OAuth for Claude Code, Claude.ai, Desktop, mobile, and Cowork",
+  "description": "Claude Code marketplace for the Gumlet MCP plugin",
   "owner": {
-    "name": "Gumlet"
+    "name": "Gumlet",
+    "url": "https://www.gumlet.com"
   },
   "plugins": [
     {
       "name": "gumlet-plugin",
       "source": "./plugins/gumlet-plugin",
-      "description": "Gumlet MCP over OAuth for Claude Code and hosted Claude surfaces"
+      "description": "Connect Claude Code to Gumlet video workspaces, assets, live, and insights over OAuth"
     }
   ]
 }
