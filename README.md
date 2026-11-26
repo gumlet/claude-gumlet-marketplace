@@ -20,4 +20,6 @@ From a local checkout of this repo:
 
 The plugin installs disabled. Enable it, then run `/mcp`.
 
+The plugin also ships the Gumlet CLI skills (`gumlet-account`, `gumlet-video-workspace`, `gumlet-video-asset`, `gumlet-video-asset-upload`, `gumlet-video-playlist`, `gumlet-video-live`, `gumlet-channel-viewer`, `gumlet-image-source`, `gumlet-image-purge`). Those skills run the [`gumlet` CLI](https://github.com/gumlet/cli) (`npm install -g @gumlet/cli`, then `gumlet login`). Live account actions still go through the MCP server.
+
 OAuth callback for this plugin: `http://localhost:21342/callback`. The client secret is not stored in this repo.
